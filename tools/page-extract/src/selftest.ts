@@ -32,6 +32,7 @@ console.log("\nnormalize");
 check("全大文字に揃える", normalize("I have to go"), "I HAVE TO GO");
 check("連続する空白と改行を1つに潰す", normalize("NOT IF I\n  CAN HELP IT!"), "NOT IF I CAN HELP IT!");
 check("カーリークォートを ASCII に寄せる", normalize("DON’T"), "DON'T");
+check("バッククォートもアポストロフィとして扱う", normalize("DON`T"), "DON'T");
 check("省略記号を展開する", normalize("WAIT…"), "WAIT...");
 check("各種ダッシュを統一する", normalize("A—B"), "A-B");
 
